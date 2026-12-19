@@ -9,7 +9,7 @@ plugins {
 
 group = "io.paymos.zap"
 description =
-    "OWASP ZAP passive security scanner add-on for Paymos integrations: detects exposed credentials, cleartext or non-canonical API hosts, malformed webhook headers, unsafe Hosted Checkout URLs, and RFC 9457 error hygiene issues."
+    "ZAP passive security scanner add-on for Paymos integrations: detects exposed credentials, cleartext or non-canonical API hosts, malformed webhook headers, unsafe Hosted Checkout URLs, and RFC 9457 error hygiene issues."
 
 repositories {
     mavenCentral()
@@ -81,7 +81,7 @@ tasks.jar {
     manifest {
         attributes(
             "Automatic-Module-Name" to "io.paymos.zap",
-            "Implementation-Title" to "Paymos Security Scanner for OWASP ZAP",
+            "Implementation-Title" to "Paymos Security Scanner for ZAP",
             "Implementation-Version" to project.version.toString(),
             "Implementation-Vendor" to "Paymos Labs"
         )

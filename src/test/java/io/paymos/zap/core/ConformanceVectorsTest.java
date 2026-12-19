@@ -43,7 +43,7 @@ class ConformanceVectorsTest {
     void baseUrlAndUserAgentMatchContract() {
         assertEquals("https://api.paymos.io", PaymosJson.getString(contract, "base_url"));
         assertEquals(PaymosCatalog.API_BASE_URL, PaymosJson.getString(contract, "base_url"));
-        assertEquals("1.0.0", PaymosCatalog.ADDON_VERSION);
+        assertEquals("1.0.1", PaymosCatalog.ADDON_VERSION);
         assertTrue(PaymosCatalog.USER_AGENT.startsWith(PaymosJson.getString(contract, "user_agent_prefix")));
     }
 

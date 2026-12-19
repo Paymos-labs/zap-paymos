@@ -15,7 +15,7 @@ If you discover a security vulnerability in `zap-paymos` (for example, a false n
 
 Please include:
 
-1. Affected version of `zap-paymos` and OWASP ZAP.
+1. Affected version of `zap-paymos` and ZAP.
 2. Minimal synthetic HTTP message reproduction steps (never send live production merchant keys or signing secrets).
 3. Impact assessment and suggested remediation if available.
 

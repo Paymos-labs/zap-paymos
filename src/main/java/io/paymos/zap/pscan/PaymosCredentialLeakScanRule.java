@@ -23,7 +23,7 @@ import org.parosproxy.paros.network.HttpResponseHeader;
 import org.zaproxy.zap.extension.pscan.PluginPassiveScanner;
 
 /**
- * OWASP ZAP passive scan rule ({@value #PLUGIN_ID}) that detects exposed Paymos signing secrets,
+ * ZAP passive scan rule ({@value #PLUGIN_ID}) that detects exposed Paymos signing secrets,
  * webhook secrets, {@code Authorization: HMAC-SHA256} signatures, and live merchant API keys in
  * HTTP traffic using a bounded, provably O(n) linear-time character scanner.
  *

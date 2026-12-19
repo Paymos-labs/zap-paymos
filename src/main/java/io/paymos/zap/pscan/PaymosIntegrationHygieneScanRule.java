@@ -29,7 +29,7 @@ import org.parosproxy.paros.network.HttpResponseHeader;
 import org.zaproxy.zap.extension.pscan.PluginPassiveScanner;
 
 /**
- * OWASP ZAP passive scan rule ({@value #PLUGIN_ID}) that audits Paymos Merchant API, Hosted
+ * ZAP passive scan rule ({@value #PLUGIN_ID}) that audits Paymos Merchant API, Hosted
  * Checkout, and Webhook HTTP traffic for integration security misconfigurations across 10 distinct
  * {@code alertRef} sub-types ({@code 109102-1} through {@code 109102-10}).
  */

@@ -12,7 +12,7 @@ import java.util.regex.Pattern;
 
 /**
  * Strictly O(N) linear-time secret redactor, API credential validator, key masker, and
- * control-character scrubber for Paymos OWASP ZAP scan evidence, logs, and error summaries.
+ * control-character scrubber for Paymos ZAP scan evidence, logs, and error summaries.
  */
 public final class PaymosRedactor {
 

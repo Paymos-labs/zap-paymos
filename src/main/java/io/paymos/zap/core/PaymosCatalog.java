@@ -79,9 +79,9 @@ public final class PaymosCatalog {
     public static final String WEBHOOK_SIGNATURE_HEADER = "X-Webhook-Signature";
 
     /** Add-on semantic version matching {@code gradle.properties}. */
-    public static final String ADDON_VERSION = "1.0.0";
+    public static final String ADDON_VERSION = "1.0.1";
 
-    /** Canonical User-Agent string for the Paymos OWASP ZAP add-on. */
+    /** Canonical User-Agent string for the Paymos ZAP add-on. */
     public static final String USER_AGENT = "paymos-zap/" + ADDON_VERSION;
 
     /** Maximum positive Unix timestamp in seconds accepted by request signing and webhooks (12 digits). */

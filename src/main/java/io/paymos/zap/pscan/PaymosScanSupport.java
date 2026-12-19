@@ -11,7 +11,7 @@ import org.parosproxy.paros.network.HttpBody;
 
 /**
  * Shared bounded body reader, binary content filter, and sanitize-before-truncate helpers for
- * Paymos OWASP ZAP passive scan rules.
+ * Paymos ZAP passive scan rules.
  */
 final class PaymosScanSupport {
 

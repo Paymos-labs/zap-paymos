@@ -74,7 +74,7 @@ class ZapAddOnArchiveTest {
         assertEquals("zapaddon", doc.getDocumentElement().getTagName());
 
         assertTrue(manifestXml.contains("<name>Paymos Security Scanner</name>"), manifestXml);
-        assertTrue(manifestXml.contains("<version>1.0.0</version>"), manifestXml);
+        assertTrue(manifestXml.contains("<version>1.0.1</version>"), manifestXml);
         assertTrue(manifestXml.contains("<author>Paymos Labs</author>"), manifestXml);
         assertTrue(manifestXml.contains("<url>https://paymos.io/docs/overview</url>"), manifestXml);
         assertTrue(manifestXml.contains("<repo>https://github.com/Paymos-labs/zap-paymos</repo>"), manifestXml);

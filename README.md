@@ -1,10 +1,10 @@
-# Paymos Security Scanner — OWASP ZAP Add-on
+# Paymos Security Scanner — ZAP Add-on
 
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](LICENSE)
 [![Java 17+](https://img.shields.io/badge/Java-17%20%7C%2021-orange.svg)](https://adoptium.net/)
-[![ZAP 2.16+](https://img.shields.io/badge/OWASP%20ZAP-2.16%2B-informational.svg)](https://www.zaproxy.org/)
+[![ZAP 2.16+](https://img.shields.io/badge/ZAP-2.16%2B-informational.svg)](https://www.zaproxy.org/)
 
-Official OWASP ZAP passive security scanner add-on (`paymos`, package `io.paymos.zap`) for auditing web applications, APIs, checkout redirects, and webhook endpoints that integrate with [Paymos](https://paymos.io).
+Official ZAP passive security scanner add-on (`paymos`, package `io.paymos.zap`) for auditing web applications, APIs, checkout redirects, and webhook endpoints that integrate with [Paymos](https://paymos.io).
 
 ## About Paymos
 
@@ -54,10 +54,10 @@ Requires Java 17 or Java 21:
 The assembled `.zap` add-on archive (containing `ZapAddOn.xml`, compiled classes, `Messages.properties`, and indexed JavaHelp documentation) is written to:
 
 ```text
-build/zapAddOn/bin/paymos-beta-1.0.0.zap
+build/zapAddOn/bin/paymos-beta-1.0.1.zap
 ```
 
-Install in OWASP ZAP Desktop via **File → Load Add-on File...** and select the `.zap` archive.
+Install in ZAP Desktop via **File → Load Add-on File...** and select the `.zap` archive.
 
 ## Documentation & Links
 

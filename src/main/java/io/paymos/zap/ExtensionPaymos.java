@@ -4,7 +4,7 @@ import org.parosproxy.paros.Constant;
 import org.parosproxy.paros.extension.ExtensionAdaptor;
 
 /**
- * OWASP ZAP extension entry point for the Paymos Security Scanner add-on ({@code paymos}).
+ * ZAP extension entry point for the Paymos Security Scanner add-on ({@code paymos}).
  *
  * <p>Passive scan rules in {@code io.paymos.zap.pscan} are discovered automatically by ZAP via
  * {@code ZapAddOn.xml} ({@code <pscanrules>}), while this extension exposes add-on metadata,
