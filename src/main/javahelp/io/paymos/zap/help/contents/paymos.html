@@ -1,0 +1,58 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title>Paymos Security Scanner</title>
+</head>
+<body>
+<h1>Paymos Security Scanner</h1>
+
+<p>
+The <strong>Paymos Security Scanner</strong> add-on provides passive security scan rules for
+auditing web applications, backend APIs, checkout redirects, and webhook endpoints that integrate
+with <a href="https://paymos.io">Paymos</a>.
+</p>
+
+<h2>About Paymos</h2>
+<p>
+<a href="https://paymos.io">Paymos</a> is a custodial crypto payment processor with unified
+double-entry merchant balances per asset. It accepts 4 stablecoins (<code>USDT</code>,
+<code>USDC</code>, <code>USD1</code>, <code>DAI</code>; 2 invoice decimal places) and gold-backed
+<code>XAUT</code> (6 invoice decimal places) across 13 mainnet deposit networks (11 withdrawal
+networks; <code>NEAR</code> and <code>SUI</code> are deposit-only), supports invoicing in 45 ISO
+4217 fiat currencies or supported crypto assets, offers self-serve onboarding with no KYC/KYB
+gating Sandbox or Production at sign-up, and charges a 1.0% standard incoming processing fee
+(down to 0.3% on request for high-volume merchants) with 0% Paymos withdrawal commission
+(disclosed network fee only).
+</p>
+
+<h2>Passive Scan Rules</h2>
+<ul>
+  <li>
+    <a href="credential-leak.html"><strong>Paymos Credential or Signing Secret Exposure (109101)</strong></a>:
+    Detects exposed Paymos signing secrets, webhook secrets, reflected
+    <code>Authorization: HMAC-SHA256</code> signatures, and live merchant keys across HTTP
+    requests and responses using a bounded linear-time scanner that masks every matched value
+    before creating alerts.
+  </li>
+  <li>
+    <a href="integration-hygiene.html"><strong>Paymos Integration Security Hygiene (109102)</strong></a>:
+    Detects cleartext HTTP or non-canonical Paymos API hosts and paths, non-canonical or malformed
+    <code>X-Webhook-Signature</code> and authentication headers, invalid
+    <code>X-Request-Timestamp</code> values, unsafe Hosted Checkout URLs, and missing security
+    headers or stack-trace disclosures on Paymos RFC 9457 <code>application/problem+json</code>
+    error responses.
+  </li>
+</ul>
+
+<h2>Official Paymos Documentation</h2>
+<ul>
+  <li><a href="https://paymos.io/docs/overview">Paymos API Overview</a></li>
+  <li><a href="https://paymos.io/docs/webhooks/verify">Paymos Webhook Signature Verification</a></li>
+  <li><a href="https://paymos.io/docs/errors/codes">Paymos RFC 9457 Error Codes</a></li>
+  <li><a href="https://paymos.io/docs/testing">Paymos Sandbox Testing Guide</a></li>
+  <li><a href="https://paymos.io/privacy">Paymos Privacy Policy</a></li>
+</ul>
+
+</body>
+</html>

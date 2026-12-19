@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE toc
+  PUBLIC "-//Sun Microsystems Inc.//DTD JavaHelp TOC Version 2.0//EN"
+         "http://java.sun.com/products/javahelp/toc_2_0.dtd">
+
+<toc version="2.0">
+  <tocitem text="ZAP User Guide" tocid="toplevelitem">
+    <tocitem text="Add Ons" tocid="addons">
+      <tocitem text="Paymos Security Scanner" target="paymos">
+        <tocitem text="Credential and Signing Secret Exposure" target="paymos.credentialleak"/>
+        <tocitem text="Integration Security Hygiene" target="paymos.hygiene"/>
+      </tocitem>
+    </tocitem>
+  </tocitem>
+</toc>

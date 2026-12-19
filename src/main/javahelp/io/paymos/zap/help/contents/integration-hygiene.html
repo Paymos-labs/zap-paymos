@@ -1,0 +1,85 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title>Paymos Integration Security Hygiene</title>
+</head>
+<body>
+<h1>Paymos Integration Security Hygiene (Plugin ID 109102)</h1>
+
+<p>
+This passive scan rule inspects outgoing HTTP requests and incoming HTTP responses for common
+security misconfigurations in Paymos Merchant API, Hosted Checkout, and Webhook integrations.
+</p>
+
+<h2>Alert Sub-types</h2>
+<ul>
+  <li>
+    <strong>109102-1 (High Risk, CWE-319) — Cleartext HTTP Paymos Endpoint:</strong>
+    Flags cleartext <code>http://</code> traffic or embedded links targeting Paymos domains.
+  </li>
+  <li>
+    <strong>109102-2 (Medium Risk, CWE-16) — Non-Canonical Paymos API Host Configured:</strong>
+    Flags non-canonical <code>*.paymos.io</code> subdomains or trailing-dot hostnames. Both
+    Sandbox and Production share <code>https://api.paymos.io</code> (selected strictly by API key
+    prefix and <code>/v1/sandbox/...</code> simulation routes).
+  </li>
+  <li>
+    <strong>109102-3 (Low Risk, CWE-16) — Non-Canonical Paymos API Path:</strong>
+    Flags non-canonical API path prefixes or legacy time paths instead of canonical
+    <code>/v1/...</code> routes such as <code>GET /v1/time</code>.
+  </li>
+  <li>
+    <strong>109102-4 (Medium Risk, CWE-345) — Non-Canonical Paymos Webhook Signature Header:</strong>
+    Flags legacy custom webhook headers instead of canonical <code>X-Webhook-Signature</code>.
+  </li>
+  <li>
+    <strong>109102-5 (Medium Risk, CWE-287) — Non-Canonical Paymos API Authentication Header or Scheme:</strong>
+    Flags legacy custom API auth headers or non-<code>HMAC-SHA256</code>
+    <code>Authorization</code> schemes on <code>api.paymos.io</code>.
+  </li>
+  <li>
+    <strong>109102-6 (Medium Risk, CWE-345) — Malformed or Duplicate Paymos X-Webhook-Signature Header:</strong>
+    Flags duplicate or syntactically malformed <code>X-Webhook-Signature</code> headers on Paymos
+    webhook requests.
+  </li>
+  <li>
+    <strong>109102-7 (Low Risk, CWE-345) — Missing or Invalid X-Request-Timestamp:</strong>
+    Flags missing, duplicated, or non-canonical <code>X-Request-Timestamp</code> headers on signed
+    <code>api.paymos.io</code> requests.
+  </li>
+  <li>
+    <strong>109102-8 (Medium Risk, CWE-601) — Unsafe or Tampered Hosted Checkout URL:</strong>
+    Validates outgoing Hosted Checkout requests, <code>Location</code>/<code>Refresh</code>
+    headers, and response body URLs (including JSON-escaped URLs) strictly against
+    <code>https://checkout.paymos.io/invoice/{id}</code> and
+    <code>https://pay.paymos.io/i/{id}</code>.
+  </li>
+  <li>
+    <strong>109102-9 (Low Risk, CWE-693) — RFC 9457 ProblemDetails Missing Security Headers:</strong>
+    Flags Paymos-scoped <code>application/problem+json</code> error responses missing
+    <code>X-Content-Type-Options: nosniff</code> or exact <code>Cache-Control: no-store</code>.
+  </li>
+  <li>
+    <strong>109102-10 (Medium Risk, CWE-209) — Paymos Webhook or Error Endpoint Discloses Stack Trace:</strong>
+    Flags Paymos-scoped webhook or RFC 9457 error responses disclosing internal stack traces
+    (Java, Node.js/JS, .NET, Python, or PHP).
+  </li>
+</ul>
+
+<h2>References</h2>
+<ul>
+  <li><a href="https://paymos.io/docs/overview">Paymos API Overview</a></li>
+  <li><a href="https://paymos.io/docs/webhooks/verify">Paymos Webhook Verification</a></li>
+  <li><a href="https://paymos.io/docs/errors/codes">Paymos RFC 9457 Error Codes</a></li>
+  <li><a href="https://paymos.io/docs/testing">Paymos Sandbox Testing Guide</a></li>
+</ul>
+
+<h2>See Also</h2>
+<ul>
+  <li><a href="paymos.html">Paymos Security Scanner Overview</a></li>
+  <li><a href="credential-leak.html">Paymos Credential or Signing Secret Exposure</a></li>
+</ul>
+
+</body>
+</html>
